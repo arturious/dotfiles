@@ -153,10 +153,12 @@ local function onScroll(e)
     return false
   end
 
+  -- После mult положительная дельта — скролл вверх / влево (как left-свайп даёт +dx).
+  -- К краю с Dock: слева += dx, справа -= dx, снизу -= dy (вниз против оси).
   local dy = e:getProperty(props.scrollWheelEventPointDeltaAxis1) * gesture.mult
   local dx = e:getProperty(props.scrollWheelEventPointDeltaAxis2) * gesture.mult
   if gesture.edge == "bottom" then
-    gesture.sum = gesture.sum + dy
+    gesture.sum = gesture.sum - dy
   elseif gesture.edge == "left" then
     gesture.sum = gesture.sum + dx
   else

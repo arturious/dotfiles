@@ -13,13 +13,20 @@
     "swift-lsp@claude-plugins-official": true,
     "vercel@claude-plugins-official": true,
     "tmux-claude-hatch@tmux-claude-hatch": true,
-    "rust-analyzer-lsp@claude-plugins-official": true
+    "rust-analyzer-lsp@claude-plugins-official": true,
+    "modern-web-guidance@googlechrome": true
   },
   "extraKnownMarketplaces": {
     "tmux-claude-hatch": {
       "source": {
         "source": "github",
         "repo": "craftzdog/tmux-claude-hatch"
+      }
+    },
+    "googlechrome": {
+      "source": {
+        "source": "github",
+        "repo": "GoogleChrome/modern-web-guidance"
       }
     }
   },
