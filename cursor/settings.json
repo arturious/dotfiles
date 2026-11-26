@@ -80,4 +80,5 @@
     "cursor.chatMaxWidth": 1600,
     "cursor.composer.conversationDensity": "detailed",
     "cursor.general.fontSmoothingAntialiased_v2": false,
+    "editor.accessibilitySupport": "on",
 }
