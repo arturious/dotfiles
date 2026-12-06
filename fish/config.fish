@@ -62,3 +62,10 @@ if test -f $LOCAL_CONFIG
     source $LOCAL_CONFIG
 end
 
+# >>> grok installer >>>
+fish_add_path $HOME/.grok/bin
+# <<< grok installer <<<
+
+
+# Added by Antigravity CLI installer
+set -gx PATH "/Users/arturious/.local/bin" $PATH
